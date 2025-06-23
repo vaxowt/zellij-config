@@ -176,6 +176,7 @@ keybinds clear-defaults=true {
     }
     shared_except "locked" "tab" "scroll" "entersearch" "renametab" "renamepane" {
         bind "s" { SwitchToMode "scroll"; }
+        bind "/" { SwitchToMode "entersearch"; }
     }
     shared_among "normal" "resize" "tab" "scroll" "prompt" "tmux" {
         bind "p" { SwitchToMode "pane"; }
